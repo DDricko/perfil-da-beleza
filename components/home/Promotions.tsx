@@ -15,9 +15,6 @@ interface Promo {
   title: string;
   includes: string[];
   benefits: string[];
-  price: string;
-  originalPrice?: string;
-  priceNote?: string;
 }
 
 const PROMOS: Promo[] = [
@@ -27,8 +24,6 @@ const PROMOS: Promo[] = [
     title: 'Rejuvenescimento Facial Completo',
     includes: ['5 aplicações de colágeno'],
     benefits: ['Estimula colágeno', 'Reduz rugas', 'Hidratação profunda'],
-    price: 'R$ 599,00',
-    originalPrice: 'R$ 700,00',
   },
   {
     badge: 'RELAX',
@@ -41,8 +36,6 @@ const PROMOS: Promo[] = [
       'Café da tarde especial',
     ],
     benefits: ['Reduz estresse', 'Relaxamento profundo'],
-    price: '5x de R$ 122,31',
-    priceNote: 'sem juros',
   },
   {
     badge: 'FACIAL',
@@ -54,8 +47,6 @@ const PROMOS: Promo[] = [
       '1 aplicação de cílios',
     ],
     benefits: ['Pele firme', 'Efeito iluminado', 'Olhar realçado'],
-    price: '4x de R$ 194,32',
-    priceNote: 'sem juros',
   },
   {
     badge: 'CORPORAL',
@@ -67,8 +58,6 @@ const PROMOS: Promo[] = [
       '5 sessões de eletro',
     ],
     benefits: ['Modelagem corporal', 'Redução de medidas', 'Resultados visíveis'],
-    price: '10x de R$ 159,25',
-    priceNote: 'sem juros',
   },
 ];
 
@@ -141,23 +130,6 @@ export default function Promotions() {
                       </span>
                     ))}
                   </div>
-                </div>
-
-                {/* Preço */}
-                <div className="mt-4 border-t border-zinc-100 pt-4">
-                  {promo.originalPrice && (
-                    <span className="block text-[13px] text-zinc-400 line-through">
-                      {promo.originalPrice}
-                    </span>
-                  )}
-                  <span className="block text-[20px] font-bold text-[#5E2D53] leading-tight">
-                    {promo.price}
-                  </span>
-                  {promo.priceNote && (
-                    <span className="text-[11px] font-medium text-emerald-600">
-                      {promo.priceNote}
-                    </span>
-                  )}
                 </div>
 
                 {/* CTA */}
